@@ -41,7 +41,7 @@ namespace Analogy.LogViewer.LiteDB.IAnalogy
             //nop
         }
 
-        public override async Task<IEnumerable<IAnalogyLogMessage>> Process(string fileName, CancellationToken token, ILogMessageCreatedHandler messagesHandler)
+        public override async Task<IEnumerable<IAnalogyLogMessage>> Process(string fileName, ILogMessageCreatedHandler messagesHandler, CancellationToken token)
         {
             var messages = new List<IAnalogyLogMessage>();
             ConnectionString connection = new ConnectionString();
